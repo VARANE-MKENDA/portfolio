@@ -81,7 +81,7 @@ export const projects = [
   {
     title: "Customer Shopping Behavior Analysis",
     tech: ["Python", "Pandas", "SQL", "Power BI"],
-    image: null,
+    image: "/projects/customer-shopping-dashboard.png",
     description:
       "Analyzed customer shopping data through a complete workflow covering data preparation and exploratory analysis in Python, business queries in SQL, and an interactive Power BI dashboard.",
     objective:
