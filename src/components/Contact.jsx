@@ -45,6 +45,11 @@ export default function Contact() {
     const nextErrors = validate(values);
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length === 0) {
+      const subject = encodeURIComponent(values.subject);
+      const body = encodeURIComponent(
+        `Hi Privance,\n\n${values.message}\n\nFrom: ${values.name}\nEmail: ${values.email}`
+      );
+      window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
       setStatus("sent");
       setValues(initialForm);
     }
@@ -174,7 +179,7 @@ export default function Contact() {
 
         {status === "sent" && (
           <p role="status" className="text-emerald-400 text-sm text-center pt-1">
-            Message sent. I'll get back to you shortly.
+            Your email draft has been opened.
           </p>
         )}
       </motion.form>

@@ -6,8 +6,7 @@ const links = [
   { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
   { label: "GitHub", href: profile.github },
-  { label: "LinkedIn", href: profile.linkedin },
-];
+].filter((link) => link.href);
 
 export default function Footer() {
   return (

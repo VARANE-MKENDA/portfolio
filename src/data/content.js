@@ -5,7 +5,7 @@ export const profile = {
   email: "mkendaprivance@gmail.com",
   phone: "+255 679 844 384",
   github: "https://github.com/VARANE-MKENDA",
-  linkedin: "#", // placeholder — add your LinkedIn URL
+  linkedin: "",
   statement:
     "I specialize in Python, SQL, Power BI, and Flask to turn data into meaningful insights and build data-driven applications.",
   eyebrow: ["Data Analysis", "Data Science", "Research & Analytics"],
@@ -78,6 +78,20 @@ export const skillGroups = [
 ];
 
 export const projects = [
+  {
+    title: "Customer Shopping Behavior Analysis",
+    tech: ["Python", "Pandas", "SQL", "Power BI"],
+    image: null,
+    description:
+      "Analyzed customer shopping data through a complete workflow covering data preparation and exploratory analysis in Python, business queries in SQL, and an interactive Power BI dashboard.",
+    objective:
+      "Turn customer shopping data into clear insights about customer segments, loyalty, and purchase drivers.",
+    insight:
+      "Combines Python, SQL, and Power BI in one end-to-end analytics project.",
+    github: "https://github.com/VARANE-MKENDA/customer_trends_data-analysis",
+    demo: null,
+    live: false,
+  },
   {
     title: "Sales Performance Dashboard",
     tech: ["Excel", "Power BI"],
